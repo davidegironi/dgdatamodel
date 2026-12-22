@@ -7,7 +7,7 @@ CREATE DATABASE [tst_dgdatamodelsamplemodel]
  ON  PRIMARY 
 ( NAME = N'tst_dgdatamodeltest', FILENAME = N'/var/opt/mssql/data/tst_dgdatamodelsamplemodel.mdf' , SIZE = 4096KB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024KB )
  LOG ON 
-( NAME = N'tst_dgdatamodeltest_log', FILENAME = N'/var/opt/mssql/data/tst_dgdatamodelsamplemodel_1.ldf' , SIZE = 13632KB , MAXSIZE = 2048GB , FILEGROWTH = 10%)
+( NAME = N'tst_dgdatamodeltest_log', FILENAME = N'/var/opt/mssql/data/tst_dgdatamodelsamplemodel_1.ldf' , SIZE = 18240KB , MAXSIZE = 2048GB , FILEGROWTH = 10%)
  COLLATE Latin1_General_CI_AS
 END;
 ALTER DATABASE [tst_dgdatamodelsamplemodel] SET COMPATIBILITY_LEVEL = 100;
